@@ -1,0 +1,12 @@
+body{
+    background-image: url(https://static6.depositphotos.com/1032882/622/v/450/depositphotos_6223558-stock-illustration-school.jpg);
+    background-size: cover;
+    background-repeat: none;
+}
+
+.container{
+    width: 60%;
+    background-color: firebrick
+    padding: 15px;
+    text-align: :left;
+}
